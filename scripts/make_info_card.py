@@ -14,11 +14,11 @@ TITLEBAR_H = 34
 PAD = 24
 
 lines = [
-    ("header", ("Lessly K.J", "Data Analyst & AI Specialist")),
+    ("header", ("Lessly K.J", "Software & Data Analytics Enthusiast")),
     ("div", "--------------------------------------------------------"),
-    ("item", ("Role", "Data Analytics Specialist | AI & Machine Learning")),
+    ("item", ("Role", "B.Sc. CS with Data Analytics | Open to Tech Roles")),
     ("item", ("GitHub", "https://github.com/LESSLY-KJ")),
-    ("item", ("Focus", "Big Data Analytics, Advanced EDA, Predictive Modeling, AI")),
+    ("item", ("Focus", "Python, SQL, Problem Solving, Data Analytics & AI")),
     ("item", ("Projects", "Ecommerce Big Data, NGO Analytics, Titanic EDA")),
     ("item", ("Languages", "Python, SQL, R, Bash")),
     ("item", ("Tools", "Pandas, NumPy, Scikit-learn, Git, PowerBI / Excel")),

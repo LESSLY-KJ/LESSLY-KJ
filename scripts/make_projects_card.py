@@ -40,7 +40,7 @@ PROJECTS = [
         "title": "Connect With Me",
         "tag": "NETWORKING • OPEN TO WORK",
         "tag_type": "purple",
-        "desc": "Always open to data analyst collaborations, predictive modeling projects, and opportunities."
+        "desc": "Open to software, Python, SQL, and data analytics collaborations and fresher opportunities."
     }
 ]
 
